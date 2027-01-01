@@ -1,0 +1,17 @@
+{
+  "name": "mops",
+  "displayName": "Mops",
+  "version": "1.0.0",
+  "description": "Hand tasks to your Mops crew, check progress and see what needs your approval.",
+  "author": {
+    "name": "MediaSavior",
+    "email": "contact@mediasavior.com"
+  },
+  "homepage": "https://mops.bot",
+  "repository": "https://github.com/nathanialgeorge/mediasavior-cursor-plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["mops", "tasks", "automation", "approvals", "mcp"],
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}

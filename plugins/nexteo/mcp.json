@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nexteo": {
+      "type": "http",
+      "url": "https://api.nexteo.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mops": {
+      "type": "http",
+      "url": "https://mops.bot/mcp"
+    }
+  }
+}

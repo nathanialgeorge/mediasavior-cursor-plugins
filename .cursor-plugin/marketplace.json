@@ -1,0 +1,23 @@
+{
+  "name": "mediasavior",
+  "owner": {
+    "name": "MediaSavior",
+    "email": "contact@mediasavior.com"
+  },
+  "metadata": {
+    "description": "NextEO and Mops plugins for Cursor by MediaSavior.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "nexteo",
+      "source": "./plugins/nexteo",
+      "description": "Check how your business appears in AI search with visibility scores, tracked prompts and citations."
+    },
+    {
+      "name": "mops",
+      "source": "./plugins/mops",
+      "description": "Hand tasks to your Mops crew, check progress and see what needs your approval."
+    }
+  ]
+}
