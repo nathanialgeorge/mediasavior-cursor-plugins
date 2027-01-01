@@ -1,0 +1,17 @@
+{
+  "name": "nexteo",
+  "displayName": "NextEO",
+  "version": "1.0.0",
+  "description": "Check how your business appears in AI search with visibility scores, tracked prompts and citations.",
+  "author": {
+    "name": "MediaSavior",
+    "email": "contact@mediasavior.com"
+  },
+  "homepage": "https://www.nexteo.ai",
+  "repository": "https://github.com/nathanialgeorge/mediasavior-cursor-plugins",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["nexteo", "ai-search", "visibility", "citations", "mcp"],
+  "category": "integrations",
+  "mcpServers": "./mcp.json"
+}
